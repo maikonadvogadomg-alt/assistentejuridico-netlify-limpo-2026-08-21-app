@@ -1,0 +1,24 @@
+{
+  "titulo": "AssistenteJuridico-Netlify-Limpo-2026-08-21",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "auditoria.html",
+      "nome": "Auditoria Financeira - Assistente Jurídico",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon-192.png"
+    },
+    {
+      "path": "index.html",
+      "nome": "Assistente IA Jurídico",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}
