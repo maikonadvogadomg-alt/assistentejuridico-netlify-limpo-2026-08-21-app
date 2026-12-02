@@ -1,0 +1,51 @@
+{
+  "name": "assistentejuridico-netlify-limpo-2026-08-21",
+  "version": "1.0.0",
+  "description": "AssistenteJuridico-Netlify-Limpo-2026-08-21",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7812,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikonadvogadomgalt.assistentejuridiconetlifylimpo20260821.pc",
+    "productName": "AssistenteJuridico-Netlify-Limpo-2026-08-21",
+    "executableName": "assistentejuridico-netlify-limpo-2026-08-21",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AssistenteJuridico-Netlify-Limpo-2026-08-21",
+      "artifactName": "assistentejuridico-netlify-limpo-2026-08-21-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "assistentejuridico-netlify-limpo-2026-08-21-sem-instalar.exe"
+    }
+  }
+}
